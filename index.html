@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="حمّل واصل لويندوز وماك وأندرويد. جرّبه 5 أيام مجانًا.">
+<title>تحميل واصل</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* layout: single centered column, brand, headline, one card per device; the visitor's device floats first */
+:root{--bg:#0B1322;--card:#152036;--line:#27354F;--fg:#F4F6FB;--muted:#A9B0C2;--a1:#4DA3FF;--a2:#5FE0C0;--ink:#06202A;
+--f:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);direction:rtl;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 48px;display:flex;flex-direction:column;gap:26px}
+.brand{display:flex;align-items:center;gap:14px}.logo{width:56px;height:56px}
+.brand b{font-size:2rem}.brand small{display:block;color:var(--muted);font-size:.85rem;margin-top:-6px}
+h1{font-size:1.9rem;margin:0;line-height:1.3;text-wrap:balance}
+h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:6px 0 0}
+.list{display:flex;flex-direction:column;gap:12px}
+.dev{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.dev.me{border-color:var(--a2)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.top b{font-size:1.25rem}.top span{color:var(--muted);font-size:.9rem}
+.tag{display:none;font-size:.8rem;font-weight:700;color:var(--ink);background:var(--a2);border-radius:999px;padding:2px 10px}
+.dev.me .tag{display:inline-block}.top .tag{color:var(--ink);font-size:.8rem}
+.btn{display:block;text-align:center;font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink);border-radius:12px;padding:13px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.btn:focus-visible,.alt:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.alt{color:var(--muted);font-size:.88rem}
+.trial{text-align:center;color:var(--muted);font-size:.95rem}.trial b{color:var(--a2)}
+.note{font-size:.85rem;color:var(--muted);text-align:center}
+</style>
+<style>*{box-sizing:border-box}body{margin:0}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand"><svg viewBox="0 0 928 928" class="logo" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#4DA3FF"/><stop offset="1" stop-color="#5FE0C0"/></linearGradient></defs>
+<rect width="928" height="928" rx="223" fill="url(#g)"/>
+<polyline points="202,292 332,682 464,392 596,682 726,292" fill="none" stroke="#06202A" stroke-width="112"
+ stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="202" cy="292" r="98" fill="#06202A"/><circle cx="202" cy="292" r="44" fill="#5FE0C0"/>
+<circle cx="726" cy="292" r="98" fill="#06202A"/><circle cx="726" cy="292" r="44" fill="#5FE0C0"/></svg><div><b>واصل</b><small>Wasel 2.0</small></div></div>
+<div><h1>برنامج واحد <span>بدل خمسة</span></h1><p class="lead">اختر جهازك وابدأ التحميل.</p></div>
+<div class="list" id="list">
+<div class="dev" id="win"><div class="top"><b>ويندوز <span class="tag">جهازك</span></b><span>ويندوز 10 و11 • 50 ميجا تقريبًا</span></div>
+<a class="btn" href="https://github.com/TurkiL13/wasel-updates/releases/latest/download/Wasel-Setup.exe">حمّل لويندوز</a></div>
+<div class="dev" id="mac"><div class="top"><b>ماك <span class="tag">جهازك</span></b><span>M1 وأحدث • 68 ميجا تقريبًا</span></div>
+<a class="btn" href="https://github.com/TurkiL13/wasel-updates/releases/latest/download/Wasel-mac.dmg">حمّل للماك</a></div>
+<div class="dev" id="and"><div class="top"><b>أندرويد <span class="tag">جهازك</span></b><span>127 ميجا تقريبًا</span></div>
+<a class="btn" href="https://github.com/TurkiL13/wasel-updates/releases/latest/download/Wasel-android.apk">حمّل للأندرويد</a>
+<a class="alt" href="https://github.com/TurkiL13/wasel-updates/releases/latest/download/Wasel-android-old-phones.apk">جوالك قديم وما اشتغل؟ حمّل نسخة الأجهزة القديمة</a></div>
+</div>
+<p class="trial"><b>جرّبه 5 أيام مجانًا</b> بدون بطاقة وبدون حساب</p>
+<p class="note" id="ios" hidden>واصل غير متوفر للآيفون حاليًا.</p>
+</div>
+<script>
+(function(){var u=navigator.userAgent,id=null;
+if(/iPhone|iPad|iPod/.test(u)){document.getElementById('ios').hidden=false;return}
+if(/Android/.test(u))id='and';else if(/Mac/.test(u))id='mac';else if(/Windows/.test(u))id='win';
+if(id){var el=document.getElementById(id);el.classList.add('me');var l=document.getElementById('list');l.insertBefore(el,l.firstChild)}})();
+</script>
+</body>
+</html>
