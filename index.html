@@ -40,7 +40,7 @@ h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background
 <polyline points="202,292 332,682 464,392 596,682 726,292" fill="none" stroke="#06202A" stroke-width="112"
  stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="202" cy="292" r="98" fill="#06202A"/><circle cx="202" cy="292" r="44" fill="#5FE0C0"/>
-<circle cx="726" cy="292" r="98" fill="#06202A"/><circle cx="726" cy="292" r="44" fill="#5FE0C0"/></svg><div><b>واصل</b><small>Wasel 2.0</small></div></div>
+<circle cx="726" cy="292" r="98" fill="#06202A"/><circle cx="726" cy="292" r="44" fill="#5FE0C0"/></svg><div><b>واصل</b><small id="ver">Wasel</small></div></div>
 <div><h1>برنامج واحد <span>بدل خمسة</span></h1><p class="lead">اختر جهازك وابدأ التحميل.</p></div>
 <div class="list" id="list">
 <div class="dev" id="win"><div class="top"><b>ويندوز <span class="tag">جهازك</span></b><span>ويندوز 10 و11 • 50 ميجا تقريبًا</span></div>
@@ -53,12 +53,14 @@ h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background
 </div>
 <p class="trial"><b>جرّبه 5 أيام مجانًا</b> بدون بطاقة وبدون حساب</p>
 <p class="note" id="ios" hidden>واصل غير متوفر للآيفون حاليًا.</p>
+<footer class="note" dir="ltr">© 2026 Tulana | تولانا</footer>
 </div>
 <script>
 (function(){var u=navigator.userAgent,id=null;
 if(/iPhone|iPad|iPod/.test(u)){document.getElementById('ios').hidden=false;return}
 if(/Android/.test(u))id='and';else if(/Mac/.test(u))id='mac';else if(/Windows/.test(u))id='win';
 if(id){var el=document.getElementById(id);el.classList.add('me');var l=document.getElementById('list');l.insertBefore(el,l.firstChild)}})();
+fetch('https://api.github.com/repos/TurkiL13/wasel-updates/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(d){var m=d&&/^v?(\d+(?:\.\d+)*)(?:-\d+)?$/i.exec(String(d.tag_name||'').trim());if(m)document.getElementById('ver').textContent='Wasel '+m[1]}).catch(function(){});
 </script>
 </body>
 </html>
