@@ -53,13 +53,14 @@ h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background
 </div>
 <p class="trial"><b>جرّبه 5 أيام مجانًا</b> بدون بطاقة وبدون حساب</p>
 <p class="note" id="ios" hidden>واصل غير متوفر للآيفون حاليًا.</p>
+<footer class="note" dir="ltr">© 2026 Tulana | تولانا</footer>
 </div>
 <script>
 (function(){var u=navigator.userAgent,id=null;
 if(/iPhone|iPad|iPod/.test(u)){document.getElementById('ios').hidden=false;return}
 if(/Android/.test(u))id='and';else if(/Mac/.test(u))id='mac';else if(/Windows/.test(u))id='win';
 if(id){var el=document.getElementById(id);el.classList.add('me');var l=document.getElementById('list');l.insertBefore(el,l.firstChild)}})();
-fetch('https://api.github.com/repos/TurkiL13/wasel-updates/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(d){var v=d&&String(d.tag_name||'').replace(/^v/i,'');if(/^\d+(\.\d+)*$/.test(v))document.getElementById('ver').textContent='Wasel '+v}).catch(function(){});
+fetch('https://api.github.com/repos/TurkiL13/wasel-updates/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(d){var m=d&&/^v?(\d+(?:\.\d+)*)(?:-\d+)?$/i.exec(String(d.tag_name||'').trim());if(m)document.getElementById('ver').textContent='Wasel '+m[1]}).catch(function(){});
 </script>
 </body>
 </html>
