@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getwasel.github.io/sitemap.xml
